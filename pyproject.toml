@@ -1,12 +1,12 @@
 [project]
-name = "blank-app-template"
+name = "umpire-state-building"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "MIS 545: predicting next-pitch MLB outcomes with XGBoost V1 (Streamlit app)."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "huggingface-hub>=2.4.0",
-    "scikit-learn>=1.9.1",
+    "pandas>=2.2",
+    "plotly>=5.20",
     "streamlit>=1.61.1",
 ]
 
